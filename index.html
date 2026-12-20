@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>MaskChat – আড্ডা দিন, নতুন বন্ধু খুঁজুন</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a7d52">
+<meta name="description" content="বাংলাদেশের জন্য বেনামী চ্যাট: অচেনা বন্ধুর সাথে কথা বলুন বা নিজের চ্যাট রুম খুলুন। Anonymous chat and chat rooms for Bangladesh.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230a7d52'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<!-- HOME -->
+<section class="scr on" id="s-home"><div class="center home">
+  <button class="ghost langbtn" id="lang" type="button">English</button>
+
+  <div class="hero">
+    <svg class="maska" viewBox="0 0 220 250" role="img" aria-label="Maska, the MaskChat mascot">
+      <g class="float">
+        <path d="M110 18C58 18 30 60 32 112C33 150 28 190 44 226C60 214 66 190 66 170L154 170C154 190 160 214 176 226C192 190 187 150 188 112C190 60 162 18 110 18Z" fill="#2b2457"/>
+        <path d="M52 56L58 14L96 38Z" fill="#2b2457"/><path d="M61 46L64 25L82 37Z" fill="#f59ab5"/>
+        <path d="M168 56L162 14L124 38Z" fill="#2b2457"/><path d="M159 46L156 25L138 37Z" fill="#f59ab5"/>
+        <rect x="98" y="146" width="24" height="40" rx="10" fill="#f3cdb9"/>
+        <path d="M40 252C40 202 72 180 110 180C148 180 180 202 180 252Z" fill="#0a7d52"/>
+        <path d="M86 184Q110 212 134 184" fill="none" stroke="#d9f5e8" stroke-width="5" stroke-linecap="round"/>
+        <path d="M60 204C55 218 57 234 63 246" fill="none" stroke="#0a7d52" stroke-width="20" stroke-linecap="round"/>
+        <ellipse cx="110" cy="112" rx="54" ry="50" fill="#ffe6d8"/>
+        <ellipse cx="73" cy="135" rx="10" ry="6" fill="#ff9fb0" opacity=".55"/>
+        <ellipse cx="147" cy="135" rx="10" ry="6" fill="#ff9fb0" opacity=".55"/>
+        <g class="eyes">
+          <ellipse cx="86" cy="118" rx="12" ry="16" fill="#1d1b3a"/><ellipse cx="86" cy="119" rx="9.5" ry="13" fill="#22b8a0"/><ellipse cx="86" cy="120" rx="5" ry="8" fill="#0f2a3a"/>
+          <circle cx="82.5" cy="113" r="3.8" fill="#fff"/><circle cx="90" cy="124" r="1.9" fill="#fff"/>
+          <ellipse cx="134" cy="118" rx="12" ry="16" fill="#1d1b3a"/><ellipse cx="134" cy="119" rx="9.5" ry="13" fill="#22b8a0"/><ellipse cx="134" cy="120" rx="5" ry="8" fill="#0f2a3a"/>
+          <circle cx="130.5" cy="113" r="3.8" fill="#fff"/><circle cx="138" cy="124" r="1.9" fill="#fff"/>
+        </g>
+        <path d="M72 106Q86 97 100 106M120 106Q134 97 148 106" fill="none" stroke="#1d1b3a" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M101 141Q110 153 119 141Z" fill="#d9546f" stroke="#d9546f" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M52 114C46 56 82 32 110 32C138 32 174 56 168 114C160 90 150 80 138 74C132 90 118 94 110 80C102 94 88 90 82 74C70 80 60 90 52 114Z" fill="#2b2457"/>
+        <path d="M52 114C50 140 54 160 60 178L72 174C66 152 68 132 68 114Z" fill="#2b2457"/>
+        <path d="M168 114C170 140 166 160 160 178L148 174C154 152 152 132 152 114Z" fill="#2b2457"/>
+        <path d="M80 50Q110 32 140 50" fill="none" stroke="#4a3f8f" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+        <path d="M126 38C142 26 166 34 172 52C160 62 140 60 126 54Z" fill="#fff" stroke="#cfd9d4" stroke-width="2"/>
+        <ellipse cx="144" cy="46" rx="4" ry="2.6" fill="#2b2457" transform="rotate(-18 144 46)"/><ellipse cx="158" cy="49" rx="4" ry="2.6" fill="#2b2457" transform="rotate(-18 158 49)"/>
+        <g class="arm">
+          <path d="M160 200C178 192 190 172 193 150" fill="none" stroke="#0a7d52" stroke-width="20" stroke-linecap="round"/>
+          <circle cx="193" cy="141" r="11" fill="#ffe6d8"/>
+        </g>
+      </g>
+    </svg>
+    <div class="bubble"><b data-i="welcomeT"></b><span id="gr"></span></div>
+  </div>
+
+  <h1>MaskChat</h1>
+  <p class="sub" data-i="tag"></p>
+  <div class="online"><span class="dot"></span><span id="onl" data-i="connecting"></span></div>
+  <div class="invite" id="inv" hidden><span id="invt"></span><button id="invgo" type="button" data-i="invGo"></button></div>
+
+  <div class="card form">
+    <input id="nick" maxlength="20" autocomplete="off" data-ip="nickPh" aria-label="Nickname">
+    <div class="chips" id="chips"></div>
+    <input id="int" maxlength="20" autocomplete="off" data-ip="intPh" aria-label="Interests">
+    <label class="age"><input type="checkbox" id="age"> <span><span data-i="agePre"></span> <a href="/terms" target="_blank" rel="noopener" data-i="terms"></a> <span data-i="and"></span> <a href="/privacy" target="_blank" rel="noopener" data-i="privacy"></a> <span data-i="agePost"></span></span></label>
+    <div id="cf"></div>
+    <button class="big" id="go" type="button" disabled data-i="go"></button>
+    <button class="big line" id="rmb" type="button" disabled data-i="rooms"></button>
+    <p class="msg" id="homeMsg"></p>
+  </div>
+
+  <p class="feat" data-i="feat"></p>
+  <p class="sub small" data-i="warn"></p>
+  <p class="sub small"><a href="/terms" target="_blank" rel="noopener" data-i="terms"></a> · <a href="/privacy" target="_blank" rel="noopener" data-i="privacy"></a></p>
+  <p class="brand" data-i="brand"></p>
+</div></section>
+
+<!-- ROOMS LOBBY -->
+<section class="scr" id="s-rooms"><div class="center lobby">
+  <div class="rtop"><button class="ghost" id="rback" type="button" data-i="back"></button><h2 data-i="roomsT"></h2></div>
+  <div class="card">
+    <h3 data-i="newRoom"></h3>
+    <input id="rname" maxlength="30" autocomplete="off" data-ip="rnamePh">
+    <label class="age"><input type="checkbox" id="rpub" checked> <span data-i="pubLbl"></span></label>
+    <button id="rc" type="button" disabled data-i="create"></button>
+  </div>
+  <div class="card">
+    <h3 data-i="joinRoom"></h3>
+    <div class="row"><input id="rcode" maxlength="9" autocomplete="off" autocapitalize="characters" data-ip="codePh"><button id="rj" type="button" disabled data-i="join"></button></div>
+  </div>
+  <div class="card">
+    <div class="row between"><h3 data-i="openRooms"></h3><button class="ghost" id="rr" type="button" data-i="refresh"></button></div>
+    <div id="rl" class="rlist"></div>
+  </div>
+  <p class="msg" id="roomMsg"></p>
+  <p class="brand" data-i="brand"></p>
+</div></section>
+
+<!-- WAITING -->
+<section class="scr" id="s-find"><div class="center">
+  <div class="radar"><i></i><i></i><i></i><span class="core"></span></div>
+  <h2 data-i="connectingT"></h2><p class="sub" id="fs"></p>
+  <button class="ghost" id="cancel" type="button" data-i="cancel"></button>
+</div></section>
+
+<!-- CHAT (1-on-1 and rooms) -->
+<section class="scr" id="s-chat">
+  <header><div class="av" id="pav"></div><div class="hd"><b id="pn"></b><small id="pst"></small></div>
+    <button class="ghost ibtn" id="mem" type="button" title="Members" aria-label="Members" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M21 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></button>
+    <button class="ghost ibtn" id="share" type="button" title="Invite link" aria-label="Invite link" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+    <button class="ghost ibtn" id="sc" type="button" title="Safety code" aria-label="Safety code"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></button>
+    <button class="ghost ibtn" id="rev" type="button" title="Share your name" aria-label="Share your name"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
+    <button class="ghost ibtn" id="rep" type="button" title="Report" aria-label="Report"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg><span class="lbl" id="replbl"></span></button>
+    <button id="next" type="button"></button></header>
+  <div class="nm" id="nm" hidden><input id="rn" maxlength="30" data-ip="rnPh"><button id="rs" type="button" data-i="share"></button></div>
+  <div class="logwrap"><div id="log"></div><div id="fun" aria-hidden="true"></div></div>
+  <div class="typing" id="typ" hidden data-i="typing"></div>
+  <div class="rbar" id="rbar" hidden><div class="rq"><b id="rbn"></b><span id="rbx"></span></div><button class="ghost ibtn" id="rbc" type="button" aria-label="Cancel reply">&times;</button></div>
+  <div class="ep" id="ep" hidden></div>
+  <div class="tools" id="tools"></div>
+  <form id="f"><input id="t" maxlength="300" autocomplete="off" disabled data-ip="typePh" aria-label="Message"><button data-i="send"></button></form>
+</section>
+
+<script src="/config.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
