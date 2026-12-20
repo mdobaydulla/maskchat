@@ -11,7 +11,7 @@ const MAX_PER_IP = +process.env.MAX_CONN_PER_IP || 5;
 const TS_SITE = process.env.TURNSTILE_SITE_KEY || "", TS_SECRET = process.env.TURNSTILE_SECRET || "";   // Cloudflare Turnstile CAPTCHA (optional)
 const BAN_MS = 60 * 60 * 1000, REPORTS_TO_BAN = 3;
 const SALT = crypto.randomBytes(16).toString("hex");           // IPs are only kept as salted hashes, in memory
-const PUB = path.join(__dirname, "public");
+const PUB = __dirname;
 const FILES = { "/": "index.html", "/index.html": "index.html", "/app.js": "app.js", "/style.css": "style.css", "/terms": "terms.html", "/terms.html": "terms.html", "/privacy": "privacy.html", "/privacy.html": "privacy.html" };
 const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8" };
 
