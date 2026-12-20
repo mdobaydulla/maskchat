@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>MaskChat – আড্ডা দিন, নতুন বন্ধু খুঁজুন</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="বাংলাদেশের জন্য বেনামী চ্যাট: অচেনা বন্ধুর সাথে কথা বলুন বা নিজের চ্যাট রুম খুলুন। Anonymous chat and chat rooms for Bangladesh.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%AD%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<!-- HOME -->
+<section class="scr on" id="s-home"><div class="center">
+  <button class="ghost langbtn" id="lang" type="button">English</button>
+  <div class="logo">🎭</div><h1>MaskChat <span class="flag">🇧🇩</span></h1>
+  <p class="greet" id="gr">বড় ভাই, ভালো আছেন? 😊</p>
+  <p class="sub" data-i="tag"></p>
+  <div class="online"><span class="dot"></span><span id="onl" data-i="connecting"></span></div>
+  <div class="invite" id="inv" hidden><span id="invt"></span><button id="invgo" type="button" data-i="invGo"></button></div>
+  <input id="nick" maxlength="20" autocomplete="off" data-ip="nickPh">
+  <div class="chips" id="chips"></div>
+  <input id="int" maxlength="20" autocomplete="off" data-ip="intPh">
+  <label class="age"><input type="checkbox" id="age"> <span data-i="agePre"></span> <a href="/terms" target="_blank" rel="noopener" data-i="terms"></a> <span data-i="and"></span> <a href="/privacy" target="_blank" rel="noopener" data-i="privacy"></a> <span data-i="agePost"></span></label>
+  <div id="cf"></div>
+  <div class="btns">
+    <button class="big" id="go" type="button" disabled data-i="go"></button>
+    <button class="big alt" id="rmb" type="button" disabled data-i="rooms"></button>
+  </div>
+  <p class="msg" id="homeMsg"></p>
+  <div class="feat"><span data-i="f1"></span><span data-i="f2"></span><span data-i="f3"></span><span data-i="f4"></span><span data-i="f5"></span></div>
+  <p class="sub small" data-i="warn"></p>
+  <p class="sub small"><a href="/terms" target="_blank" rel="noopener" data-i="terms"></a> · <a href="/privacy" target="_blank" rel="noopener" data-i="privacy"></a></p>
+  <p class="brand" data-i="brand"></p>
+</div></section>
+
+<!-- ROOMS LOBBY -->
+<section class="scr" id="s-rooms"><div class="center lobby">
+  <div class="rtop"><button class="ghost" id="rback" type="button" data-i="back"></button><h2 data-i="roomsT"></h2></div>
+  <div class="card">
+    <h3 data-i="newRoom"></h3>
+    <input id="rname" maxlength="30" autocomplete="off" data-ip="rnamePh">
+    <label class="age"><input type="checkbox" id="rpub" checked> <span data-i="pubLbl"></span></label>
+    <button id="rc" type="button" disabled data-i="create"></button>
+  </div>
+  <div class="card">
+    <h3 data-i="joinRoom"></h3>
+    <div class="row"><input id="rcode" maxlength="9" autocomplete="off" autocapitalize="characters" data-ip="codePh"><button id="rj" type="button" disabled data-i="join"></button></div>
+  </div>
+  <div class="card">
+    <div class="row between"><h3 data-i="openRooms"></h3><button class="ghost" id="rr" type="button" title="Refresh">🔄</button></div>
+    <div id="rl" class="rlist"></div>
+  </div>
+  <p class="msg" id="roomMsg"></p>
+  <p class="brand" data-i="brand"></p>
+</div></section>
+
+<!-- WAITING -->
+<section class="scr" id="s-find"><div class="center">
+  <div class="radar"><i></i><i></i><i></i><span>🌍</span></div>
+  <h2 data-i="connectingT"></h2><p class="sub" id="fs"></p>
+  <button class="ghost" id="cancel" type="button" data-i="cancel"></button>
+</div></section>
+
+<!-- CHAT (1-on-1 and rooms) -->
+<section class="scr" id="s-chat">
+  <header><div class="av" id="pav"></div><div class="hd"><b id="pn"></b><small id="pst"></small></div>
+    <button class="ghost" id="mem" type="button" title="Members" hidden>👥</button>
+    <button class="ghost" id="share" type="button" title="Share" hidden>🔗</button>
+    <button class="ghost" id="sc" type="button" title="Safety code">🔐</button>
+    <button class="ghost" id="rev" type="button" title="Share your name">🪪</button>
+    <button class="ghost" id="rep" type="button" title="Report">🚩</button>
+    <button id="next" type="button"></button></header>
+  <div class="nm" id="nm" hidden><input id="rn" maxlength="30" data-ip="rnPh"><button id="rs" type="button" data-i="share"></button></div>
+  <div class="logwrap"><div id="log"></div><div id="fun" aria-hidden="true"></div></div>
+  <div class="typing" id="typ" hidden data-i="typing"></div>
+  <div class="ep" id="ep" hidden></div>
+  <div class="tools" id="tools"></div>
+  <form id="f"><input id="t" maxlength="300" autocomplete="off" disabled data-ip="typePh"><button data-i="send"></button></form>
+</section>
+
+<script src="/config.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
