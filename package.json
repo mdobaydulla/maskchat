@@ -1,0 +1,10 @@
+{
+  "name": "kire-goru",
+  "version": "1.0.0",
+  "description": "Kire Goru: cute anonymous 1-on-1 text chat with random matching",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" },
+  "license": "MIT"
+}

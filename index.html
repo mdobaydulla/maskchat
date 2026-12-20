@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>কিরে গরু (Kire Goru) – talk to a stranger</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#ff5c9d">
+<meta name="description" content="Kire Goru: a cute, anonymous chat where a stranger cow connects you with someone new. Practise English, make friends, spread love.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<section class="scr on" id="s-home">
+  <div class="hearts"><span>💗</span><span>🌸</span><span>💕</span><span>💖</span><span>🌷</span><span>💞</span></div>
+  <main class="center">
+    <h1><span class="bn">কিরে গরু</span><small>Kire Goru</small></h1>
+    <div class="bubble" id="bub">কিরে গরু! কেমন আছিস? 💕</div>
+    <button class="cowbtn" id="go" aria-label="Talk to a stranger cow">
+      <svg class="cow" viewBox="0 0 200 200" aria-hidden="true">
+        <ellipse cx="100" cy="190" rx="58" ry="8" fill="#ffd3e4" opacity=".8"/>
+        <path d="M52 52 Q36 22 58 26 Q62 40 68 54Z" fill="#fff0c9" stroke="#e7cf93" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M148 52 Q164 22 142 26 Q138 40 132 54Z" fill="#fff0c9" stroke="#e7cf93" stroke-width="2.5" stroke-linejoin="round"/>
+        <g class="ear el"><ellipse cx="32" cy="88" rx="22" ry="12" transform="rotate(-22 32 88)" fill="#fff" stroke="#eadfe4" stroke-width="2.5"/><ellipse cx="35" cy="89" rx="12" ry="6" transform="rotate(-22 35 89)" fill="#ffb3cc"/></g>
+        <g class="ear er"><ellipse cx="168" cy="88" rx="22" ry="12" transform="rotate(22 168 88)" fill="#fff" stroke="#eadfe4" stroke-width="2.5"/><ellipse cx="165" cy="89" rx="12" ry="6" transform="rotate(22 165 89)" fill="#ffb3cc"/></g>
+        <path d="M44 98 Q44 42 100 42 Q156 42 156 98 Q156 152 100 158 Q44 152 44 98Z" fill="#fff" stroke="#eadfe4" stroke-width="3"/>
+        <path d="M45 84 Q46 48 82 46 Q72 70 62 94 Q48 98 45 84Z" fill="#3a2a33"/>
+        <path d="M155 88 Q156 60 134 52 Q138 74 142 96 Q152 98 155 88Z" fill="#3a2a33"/>
+        <g fill="#ff7eb0"><circle cx="100" cy="40" r="7"/><circle cx="90" cy="46" r="7"/><circle cx="110" cy="46" r="7"/><circle cx="94" cy="34" r="7"/><circle cx="106" cy="34" r="7"/></g><circle cx="100" cy="40" r="5" fill="#ffd24d"/>
+        <g class="eye"><ellipse cx="78" cy="98" rx="9" ry="11" fill="#2b1a25"/><circle cx="75" cy="94" r="3.6" fill="#fff"/></g>
+        <g class="eye"><ellipse cx="122" cy="98" rx="9" ry="11" fill="#2b1a25"/><circle cx="119" cy="94" r="3.6" fill="#fff"/></g>
+        <ellipse cx="60" cy="120" rx="9" ry="5.5" fill="#ff9ec2" opacity=".6"/><ellipse cx="140" cy="120" rx="9" ry="5.5" fill="#ff9ec2" opacity=".6"/>
+        <ellipse cx="100" cy="134" rx="38" ry="25" fill="#ffc2d6" stroke="#ff9ebd" stroke-width="2.5"/>
+        <ellipse cx="88" cy="132" rx="5" ry="7" fill="#d9607f"/><ellipse cx="112" cy="132" rx="5" ry="7" fill="#d9607f"/>
+        <path d="M90 147 q10 8 20 0" fill="none" stroke="#c0728f" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M64 162 Q100 152 136 162 V186 H64Z" fill="#fff" stroke="#eadfe4" stroke-width="2.5"/>
+        <ellipse cx="82" cy="176" rx="10" ry="6" fill="#3a2a33"/><circle cx="100" cy="166" r="6" fill="#ffd24d" stroke="#e0a800" stroke-width="2"/>
+      </svg>
+      <span class="cta">Talk to a stranger cow 🐮</span>
+    </button>
+    <p class="msg" id="homeMsg"></p>
+    <label class="age" id="agel"><input type="checkbox" id="age"> I am 18 or older and agree to the <a href="/terms" target="_blank" rel="noopener">Terms</a> &amp; <a href="/privacy" target="_blank" rel="noopener">Privacy</a></label>
+    <div id="cf"></div>
+    <div class="online"><span class="dot"></span><span id="onl">connecting…</span></div>
+    <p class="hint">Optional: pick what you want to talk about</p>
+    <div class="chips" id="presets"></div>
+    <p class="credit">Made with 💗 by <b>MD Obaydulla</b> · <b>Webora Digital</b></p>
+  </main>
+</section>
+
+<section class="scr" id="s-find"><main class="center">
+  <div class="radar"><i></i><i></i><i></i><span>🐮</span></div>
+  <h2>Calling a stranger cow…</h2><p class="sub" id="fs"></p>
+  <button class="ghost" id="cancel">Cancel</button>
+</main></section>
+
+<section class="scr" id="s-chat">
+  <header>
+    <div class="av" id="pav"></div>
+    <div class="hd"><b id="pn"></b><small id="pst"></small></div>
+    <button class="icon" id="rev" title="Share your name" aria-label="Share your name">🪪</button>
+    <button class="icon" id="rep" title="Report" aria-label="Report">🚩</button>
+    <button class="next" id="next">Next ⏭</button>
+  </header>
+  <div class="nm" id="nm" hidden><input id="rn" maxlength="30" placeholder="Name to share with this person"><button id="rs">Share</button></div>
+  <div id="logwrap"><div id="log"></div></div>
+  <div class="typing" id="typ" hidden><i></i><i></i><i></i></div>
+  <div class="tools" id="tools"></div>
+  <form id="f">
+    <button type="button" class="icon" id="att" aria-label="Send a file (max 5 MB)">📎</button>
+    <input id="t" maxlength="500" placeholder="Say something sweet…" autocomplete="off" enterkeyhint="send" disabled>
+    <button class="send" aria-label="Send">➤</button>
+  </form>
+  <input type="file" id="fi" hidden>
+</section>
+<script src="/config.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
